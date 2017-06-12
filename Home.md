@@ -52,6 +52,9 @@ One way to do this is creating an [uber-jar](https://stackoverflow.com/questions
 ***
 To open an already-created book you just write `BookUtil.openPlayer(player, book);` and that's all you need to know about BookApi if you already have a way to create books. If you don't have one, or if you want to see how does our API manage it, just hang on and continue to read.
 
+#### Event
+The event CustomBookOpenEvent gets called when a book is opened trough this Util
+
 ## Create Book
 ***
 BookUtil has also some utils that help you to create the book, wrapping BookMeta's instance in a more dev-friendly interface.
