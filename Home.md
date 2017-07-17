@@ -180,6 +180,6 @@ private ItemStack createGeneralBook(Player p) {
 
 ## Moar
 ***
-The example works only from MC 1.10 but the rest of the API is compatible with all MC versions down to 1.9 (double hands errors again), The only thing that isn't always compatible is the BookBuilder's generation, but if the developer doesn't call it there's no problem at all.
+The example works only from MC 1.10 but the rest of the API is compatible with all MC versions down to 1.8 (missing api), The only thing that isn't always compatible is the BookBuilder's generation, but if the developer doesn't call it there's no problem at all.
 
 If you find bugs or if you want to suggest us something use the [GitHub's issue-management system](../issues)
