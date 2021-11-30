@@ -19,7 +19,7 @@ The BookApi is on maven central, so you just need to add it to the dependencies:
   <dependency>
     <groupId>xyz.upperlevel.spigot.book</groupId>
     <artifactId>spigot-book-api</artifactId>
-    <version>1.4.1</version>
+    <version>1.6</version>
   </dependency>
 </dependencies>
 ```
